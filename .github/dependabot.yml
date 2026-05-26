@@ -1,0 +1,50 @@
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+
+  # ──────────────────────────────────────────────────────────────────────
+  # Stack-specific ecosystem updaters.
+  #
+  # The template ships only the github-actions updater (which keeps the
+  # SHA-pinned actions current). Uncomment the block(s) below for your
+  # project's language(s), or add others — see GitHub's full ecosystem
+  # reference:
+  #   https://docs.github.com/en/code-security/dependabot/working-with-dependabot/dependabot-options-reference#package-ecosystem-
+  #
+  # Dependabot applies the `dependencies` label to every PR it opens, which
+  # the release-notes script categorizes under 📦 Dependencies. Adding
+  # ecosystem updaters here is how dependency PRs become release-noted.
+  # ──────────────────────────────────────────────────────────────────────
+  #
+  # - package-ecosystem: "npm"        # JavaScript / TypeScript
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"
+  #
+  # - package-ecosystem: "pip"        # Python (requirements.txt, pyproject.toml)
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"
+  #
+  # - package-ecosystem: "gomod"      # Go modules
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"
+  #
+  # - package-ecosystem: "cargo"      # Rust
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"
+  #
+  # - package-ecosystem: "bundler"    # Ruby
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"
+  #
+  # - package-ecosystem: "docker"     # Dockerfile FROM directives
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"

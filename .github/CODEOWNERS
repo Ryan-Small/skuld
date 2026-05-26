@@ -1,0 +1,8 @@
+# Every file in this repo is owned by @OWNER.
+# GitHub uses this to auto-request review on every PR.
+# See https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+#
+# @OWNER is a placeholder. scripts/setup.sh Step 1 substitutes it with the
+# spawning repo's actual owner handle.
+
+*       @OWNER
